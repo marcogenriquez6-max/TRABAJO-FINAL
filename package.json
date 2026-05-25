@@ -15,14 +15,15 @@
     "test:e2e": "jest --config ./test/jest-e2e.json",
     "lint": "eslint \"src/**/*.ts\" --fix",
     "format": "prettier --write \"src/**/*.ts\"",
-    "prepare": "husky"
+
+    "prepare": "husky || true"
   },
   "keywords": [
     "nestjs",
     "encomiendas",
     "api"
   ],
-  "author": "",
+  "author": "Flor Wara Juaniquina Inca, Marco Gabriel Enriquez Saavedra, Alexander Romero",
   "license": "ISC",
   "dependencies": {
     "@nestjs/common": "^11.1.19",
@@ -55,6 +56,7 @@
     "@types/jest": "^30.0.0",
     "@types/node": "^25.6.0",
     "@types/passport-jwt": "^4.0.1",
+    "husky": "^9.1.7",
     "jest": "^30.3.0",
     "ts-jest": "^29.4.9",
     "ts-node": "^10.9.2",
