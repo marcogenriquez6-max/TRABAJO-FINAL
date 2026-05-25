@@ -1,0 +1,55 @@
+# ============================================
+# SISENC - .gitignore
+# ============================================
+
+# Dependencies
+node_modules/
+frontend/node_modules/
+jspm_packages/
+
+# Build output
+dist/
+frontend/dist/
+build/
+*.tsbuildinfo
+
+# Angular cache
+frontend/.angular/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Test coverage
+coverage/
+frontend/coverage/
+
+# Temp files
+tmp/
+temp/
+
+# OS files
+*.orig
+*.bak
+
+# Docker volumes
+pgdata/
+
+# Jest
+jest-cache/
